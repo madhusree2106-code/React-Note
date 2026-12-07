@@ -48,3 +48,13 @@ src/
    ```bash
    npm run build
    ```
+
+## Deploying to GitHub Pages
+
+This repository includes `.github/workflows/static.yml` configured for Vite + React:
+
+1. Push your code to the `main` (or `master`) branch on GitHub.
+2. In your GitHub repository, open **Settings → Pages**.
+3. Under **Build and deployment → Source**, select **GitHub Actions**.
+4. GitHub Actions will automatically run `npm install`, `npm run build`, and publish the built `./dist` folder.
+
