@@ -1,0 +1,103 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Default Accent: Electric Violet -> Cyan */
+  --nv-accent-primary: #7c3aed;
+  --nv-accent-secondary: #06b6d4;
+  --nv-accent-soft: rgba(124, 58, 237, 0.12);
+  --nv-accent-border: rgba(124, 58, 237, 0.34);
+  --nv-accent-glow: rgba(124, 58, 237, 0.22);
+}
+
+:root[data-accent="violet"] {
+  --nv-accent-primary: #8b5cf6;
+  --nv-accent-secondary: #22d3ee;
+  --nv-accent-soft: rgba(139, 92, 246, 0.14);
+  --nv-accent-border: rgba(139, 92, 246, 0.38);
+  --nv-accent-glow: rgba(139, 92, 246, 0.24);
+}
+
+:root[data-accent="cyan"] {
+  --nv-accent-primary: #06b6d4;
+  --nv-accent-secondary: #3b82f6;
+  --nv-accent-soft: rgba(6, 182, 212, 0.14);
+  --nv-accent-border: rgba(6, 182, 212, 0.38);
+  --nv-accent-glow: rgba(6, 182, 212, 0.24);
+}
+
+:root[data-accent="indigo"] {
+  --nv-accent-primary: #6366f1;
+  --nv-accent-secondary: #a855f7;
+  --nv-accent-soft: rgba(99, 102, 241, 0.14);
+  --nv-accent-border: rgba(99, 102, 241, 0.38);
+  --nv-accent-glow: rgba(99, 102, 241, 0.24);
+}
+
+:root[data-accent="emerald"] {
+  --nv-accent-primary: #10b981;
+  --nv-accent-secondary: #06b6d4;
+  --nv-accent-soft: rgba(16, 185, 129, 0.14);
+  --nv-accent-border: rgba(16, 185, 129, 0.38);
+  --nv-accent-glow: rgba(16, 185, 129, 0.22);
+}
+
+:root[data-accent="rose"] {
+  --nv-accent-primary: #f43f5e;
+  --nv-accent-secondary: #f59e0b;
+  --nv-accent-soft: rgba(244, 63, 94, 0.14);
+  --nv-accent-border: rgba(244, 63, 94, 0.38);
+  --nv-accent-glow: rgba(244, 63, 94, 0.22);
+}
+
+html,
+body {
+  font-family: var(--font-body);
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nv-ambient-orb {
+    animation: none !important;
+  }
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.28);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.45);
+}

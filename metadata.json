@@ -1,0 +1,6 @@
+{
+  "name": "NOTEVERSE – Smart Notes Workspace",
+  "description": "A futuristic, glassmorphic React notes management workspace with rich-text editing, folders, tags, archive, trash, and persistent LocalStorage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
